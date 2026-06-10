@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DeepSeek Chat Shell Clone</title>
+    <link rel="stylesheet" href="./styles/site.css" />
+  </head>
+  <body data-page="chat">
+    <div class="chat-app">
+      <aside class="sidebar">
+        <div class="brand-lockup sidebar-brand">
+          <div class="brand-mark" aria-hidden="true"></div>
+          <span class="brand-word">deepseek</span>
+        </div>
+
+        <button class="new-chat-btn" type="button">+ New chat</button>
+
+        <nav class="sidebar-section">
+          <p class="sidebar-title">Pinned</p>
+          <button class="sidebar-item active" type="button">Expert mode analysis</button>
+          <button class="sidebar-item" type="button">Landing page shell</button>
+          <button class="sidebar-item" type="button">Model config findings</button>
+        </nav>
+
+        <nav class="sidebar-section">
+          <p class="sidebar-title">Recent</p>
+          <button class="sidebar-item" type="button">Upload behavior diff</button>
+          <button class="sidebar-item" type="button">Search toggle notes</button>
+        </nav>
+
+        <a class="back-link" href="./index.html">Back to Sign In</a>
+      </aside>
+
+      <main class="chat-main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Public-client reconstruction</p>
+            <h1>Chat shell clone</h1>
+          </div>
+
+          <div class="model-switch" role="tablist" aria-label="Model switch">
+            <button class="model-chip active" type="button" data-model="default">
+              <span class="model-icon"></span>
+              <span>Instant</span>
+            </button>
+            <button class="model-chip" type="button" data-model="expert">
+              <span class="model-icon expert-icon"></span>
+              <span>Expert</span>
+            </button>
+            <button class="model-chip" type="button" data-model="vision">
+              <span class="model-icon vision-icon"></span>
+              <span>Vision</span>
+            </button>
+          </div>
+        </header>
+
+        <section class="workspace-grid">
+          <section class="conversation-panel">
+            <div class="assistant-card">
+              <span class="assistant-label">Assistant</span>
+              <h2>How can I help you today?</h2>
+              <p>
+                This local page mirrors the public DeepSeek web shell. The model switch reflects what appears in the
+                public bundle: <strong>default</strong>, <strong>expert</strong>, and <strong>vision</strong>.
+              </p>
+            </div>
+
+            <div class="message-list">
+              <article class="message message-user">
+                <div class="message-bubble">
+                  把整个前端基本都拿下来，然后看看专家模式怎么开。
+                </div>
+              </article>
+
+              <article class="message message-assistant">
+                <div class="message-bubble">
+                  公开 bundle 里能看到 Expert Mode 相关文案和模型类型，但可用模型不是前端硬编码，而是来自 token 保护的远程
+                  <code>model_configs</code>。
+                </div>
+              </article>
+            </div>
+
+            <div class="composer-card">
+              <div class="composer-toggles">
+                <label class="toggle">
+                  <input type="checkbox" checked data-toggle="thinking" />
+                  <span>Thinking</span>
+                </label>
+                <label class="toggle">
+                  <input type="checkbox" checked data-toggle="search" />
+                  <span>Search</span>
+                </label>
+              </div>
+
+              <label class="sr-only" for="prompt">Prompt</label>
+              <textarea id="prompt" rows="5" placeholder="Message DeepSeek…"></textarea>
+
+              <div class="composer-footer">
+                <div>
+                  <button class="ghost-btn" type="button" data-upload-btn>Attach file</button>
+                  <p class="upload-hint" data-upload-hint>
+                    Only text is extracted in Instant Mode. Upload docs or images.
+                  </p>
+                </div>
+
+                <button class="primary-btn compact" type="button">Send</button>
+              </div>
+            </div>
+          </section>
+
+          <aside class="inspector-panel">
+            <div class="inspector-card">
+              <p class="inspector-label">Expert Mode finding</p>
+              <h3>How it likely becomes visible</h3>
+              <ul class="inspector-list">
+                <li>Frontend contains three model types: <code>default</code>, <code>expert</code>, <code>vision</code>.</li>
+                <li><code>Expert Mode doesn’t support file uploads.</code> is present in the public i18n strings.</li>
+                <li><code>model_configs</code> is read from <code>__ds_remote_feature_store_model</code>.</li>
+                <li>The request path is wrapped with <code>withToken: true</code>, so account state matters.</li>
+              </ul>
+            </div>
+
+            <div class="inspector-card muted">
+              <p class="inspector-label">Working inference</p>
+              <p>
+                Expert mode is probably enabled when the logged-in account receives an <code>expert</code> entry in
+                remote model config, not by a standalone local toggle.
+              </p>
+            </div>
+          </aside>
+        </section>
+      </main>
+    </div>
+
+    <script src="./scripts/site.js"></script>
+  </body>
+</html>

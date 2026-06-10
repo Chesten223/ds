@@ -1,0 +1,5 @@
+2026/04/07-22:38:01.444 ff720 Creating DB /home/vimalinx/Projects/ds/output/browser-profile/Default/Local Storage/leveldb since it was missing.
+2026/04/07-22:38:01.450 ff720 Reusing MANIFEST /home/vimalinx/Projects/ds/output/browser-profile/Default/Local Storage/leveldb/MANIFEST-000001
+2026/04/07-23:04:47.534 ff72c Level-0 table #5: started
+2026/04/07-23:04:47.538 ff72c Level-0 table #5: 36641 bytes OK
+2026/04/07-23:04:47.540 ff72c Delete type=0 #3

@@ -1,0 +1,21 @@
+2026/04/07-22:38:03.138 ff6fb Creating DB /home/vimalinx/Projects/ds/output/browser-profile/Default/IndexedDB/https_chat.deepseek.com_0.indexeddb.leveldb since it was missing.
+2026/04/07-22:38:03.141 ff6fb Reusing MANIFEST /home/vimalinx/Projects/ds/output/browser-profile/Default/IndexedDB/https_chat.deepseek.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/07-22:46:26.896 ff70e Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/04/07-22:51:42.766 ff6fe Level-0 table #5: started
+2026/04/07-22:51:42.767 ff6fe Level-0 table #5: 2805 bytes OK
+2026/04/07-22:51:42.769 ff6fe Delete type=0 #3
+2026/04/07-22:51:42.769 ff6fb Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/04/07-22:54:41.958 ff70c Level-0 table #7: started
+2026/04/07-22:54:41.959 ff70c Level-0 table #7: 1573 bytes OK
+2026/04/07-22:54:41.961 ff70c Delete type=0 #4
+2026/04/07-22:54:41.961 ff6fb Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/04/07-23:10:59.862 ff70c Level-0 table #9: started
+2026/04/07-23:10:59.864 ff70c Level-0 table #9: 1638 bytes OK
+2026/04/07-23:10:59.865 ff70c Delete type=0 #6
+2026/04/07-23:10:59.865 ff6fb Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at '\x00\x04\x00\x00\xc8 \x00l\x00o\x00c\x00a\x00l\x00-\x00f\x00o\x00r\x00a\x00g\x00e\x00-\x00d\x00e\x00t\x00e\x00c\x00t\x00-\x00b\x00l\x00o\x00b\x00-\x00s\x00u\x00p\x00p\x00o\x00r\x00t' @ 353 : 1
+2026/04/07-23:10:59.865 ff6fb Compacting 1@0 + 1@1 files
+2026/04/07-23:10:59.866 ff6fb Generated table #10@0: 57 keys, 952 bytes
+2026/04/07-23:10:59.866 ff6fb Compacted 1@0 + 1@1 files => 952 bytes
+2026/04/07-23:10:59.868 ff6fb compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/07-23:10:59.868 ff6fb Delete type=2 #9
+2026/04/07-23:10:59.868 ff6fb Manual compaction at level-0 from '\x00\x04\x00\x00\xc8 \x00l\x00o\x00c\x00a\x00l\x00-\x00f\x00o\x00r\x00a\x00g\x00e\x00-\x00d\x00e\x00t\x00e\x00c\x00t\x00-\x00b\x00l\x00o\x00b\x00-\x00s\x00u\x00p\x00p\x00o\x00r\x00t' @ 353 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)
